@@ -84,7 +84,7 @@
                 name = "k8sss";
                 meta.mainProgram = "k8sss";
                 src = ./.;
-                vendorHash = "sha256-9ULo7SpCWM5FJW/KygCA69UNtD3abhPLhitDXM9HeiM=";
+                vendorHash = "sha256-REbK9pb2tN9Nl5hJAK+D0yfagUugo47fmCgHy/gE0QQ=";
                 nativeBuildInputs = lib.optional pkgs.stdenv.hostPlatform.isLinux pkgs.pkg-config;
                 buildInputs = lib.optional pkgs.stdenv.hostPlatform.isLinux (lib.getDev pkgs.pcsclite);
               };
