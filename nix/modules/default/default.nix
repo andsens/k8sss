@@ -98,7 +98,7 @@ in
         type = lib.types.str;
         # Kept in step with deploy/base/deployment.yaml by .github/workflows/pins.yaml, which is where Dependabot can
         # see it
-        default = "smallstep/step-ca:0.30.2";
+        default = "smallstep/step-ca:0.31.0";
       };
     };
   };
