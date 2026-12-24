@@ -91,7 +91,7 @@ in
         description = "Image of the init container that writes step-ca's configuration";
         type = lib.types.str;
         # Rewritten by .github/workflows/pins.yaml to the sha-tagged image built from the bumping commit
-        default = "ghcr.io/andsens/k8sss-bootstrap:sha-5e1e919";
+        default = "ghcr.io/andsens/k8sss-bootstrap:sha-34e8ba6";
       };
       step-ca = lib.mkOption {
         description = "Image of step-ca";
